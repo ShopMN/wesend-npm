@@ -208,13 +208,17 @@ export interface Holiday {
   starts_on: string
   ends_on: string
   rate_multiplier: number
+  /** The operators whose numbers pay `rate_multiplier` (Mobicom). Others keep the normal price. */
+  rate_carriers?: string[]
 }
 
 export interface Pricing {
   sms: {
     credits_per_part: number
-    /** The multiplier in force now. */
+    /** The multiplier in force now, on the numbers of `rate_carriers` only. */
     rate_multiplier: number
+    /** The operators whose numbers pay `rate_multiplier` (Mobicom). Others keep the normal price. */
+    rate_carriers?: string[]
     /** The name of the holiday in force now, or null. */
     holiday: string | null
     latin_part_size: number
