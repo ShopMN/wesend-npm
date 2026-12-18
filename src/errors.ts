@@ -12,6 +12,8 @@ export type WeSendErrorCode =
   | 'unsupported_number'
   | 'message_too_long'
   | 'content_rejected'
+  | 'link_rejected'
+  | 'link_unresolved'
   | 'invalid_code'
   | 'rate_limited'
   | 'recipient_rate_limited'
